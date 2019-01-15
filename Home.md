@@ -15,9 +15,17 @@ The `compatibilitytools.d` dir needs to be created under the root of your steam 
 ## After clicking Launch on the launcher, the game never starts
 Make sure the driver for your graphics card is installed correctly and can run Vulkan. You can check with `vulkaninfo` or `vulkan-cube`.
 
+If `vulkaninfo` returns:
+
+```failed with VK_ERROR_INITIALIZATION_FAILED```
+
+Then vulkan is not working correctly. If you are using Radeon on Ubuntu, please see [here](https://github.com/redmcg/wine/issues/5#issuecomment-453885532) for details on how to resolve the issue.
+
 ## When trying to login it says there was no or empty response
 Check your internet connection. If you are using IPv6, check that it is working correctly.
 This can also occur when there is a run-time library mismatch. Please ensure you are not running the Steam Beta client.
+
+I have also ran in to this issue when one of the addresses being returned by a DNS lookup was not reachable. A workaround was to add my own DNS entry to `/etc/hosts`.
 
 ## Shader issues with Horizons
 Make sure your graphics driver meets Proton's minimum requirements:
@@ -33,6 +41,15 @@ You can manually change your configuration by editing the file located at:
 `<steam_home>/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Local Settings/Application Data/Frontier Developments/Elite Dangerous/Options/Graphics/DisplaySettings.xml`
 
 Change the value of the 'FullScreen' setting to '1'
+
+## Unable to initialise network. Please check your connection
+If your netLog (which can be found under `.../steamapps/common/Elite Dangerous/Products/elite-dangerous-64/Logs`) has an entry:
+
+```IPv4 is enabled, but address not found```
+
+then this is likely caused by a missing hostname entry in your `/etc/hosts` file. Add a new entry to `/etc/hosts` with your hostname resolving to a localhost address. For example:
+
+```127.0.1.1   mydesktop```
 
 ## Can't launch some other games
 Replace the `proton` file in the root of your custom install with this version:
