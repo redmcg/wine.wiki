@@ -1,0 +1,39 @@
+# To install:
+- create a 'compatibilitytools.d' directory under your 'steam' dir. On Ubuntu this is usually under `~/.steam` (e.g: `mkdir ~/.steam/compatibilitytools.d`) but it appears to be under `~/.local/share/Steam/compatibilitytools.d` on some other distros and installs.
+- copy [Proton_3.16-6_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-5_Beta/Proton_3.16-6_Beta_ED.tar.gz) to this directory
+- extract the contents (e.g: `tar xf Proton_3.16-6_Beta_ED.tar.gz`)
+- run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 and vcrun2015 installed in the ED prefix)
+- restart Steam
+- select this release from your Steam Play settings:
+![steamplay](https://user-images.githubusercontent.com/8346438/50379437-d8e48d80-069d-11e9-9aa6-b36a0f8e0118.png)
+
+
+# Known issues + solutions:
+## Custom version not showing in Steam
+The `compatibilitytools.d` dir needs to be created under the root of your steam install. This can be found by running `ps ux | grep steam.sh` whilst steam is running. Further troubleshooting can be performed by referring to the `compat_log.txt` found under the `<steamroot>/steam/logs` dir.
+
+## After clicking Launch on the launcher, the game never starts
+Make sure the driver for your graphics card is installed correctly and can run Vulkan. You can check with `vulkaninfo` or `vulkan-cube`.
+
+## When trying to login it says there was no or empty response
+Check your internet connection. If you are using IPv6, check that it is working correctly.
+This can also occur when there is a run-time library mismatch. Please ensure you are not running the Steam Beta client.
+
+## Shader issues with Horizons
+Make sure your graphics driver meets Proton's minimum requirements:
+https://github.com/ValveSoftware/Proton/wiki/Requirements#graphics-drivers-requirements---general
+
+Also note that nvidia-driver-410 and xorg-x11-server 1.19 combinations have a [compatibility issue](https://devtalk.nvidia.com/default/topic/1044851/linux/fyi-nvidia-410-78-driver-fails-with-segmentation-fault-on-fedora-fc29-workstation-with-nvs-510-card/post/5301522/#5301522).
+
+## Game launches but I get an error "Make sure you start the game from the launcher so that you are up to date"
+This error occurs when vcrun2015 is not installed. If you have ran `./fixED.sh` then you may have to install it manually.
+
+## Can't change display settings to Fullscreen
+You can manually change your configuration by editing the file located at:
+`<steam_home>/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Local Settings/Application Data/Frontier Developments/Elite Dangerous/Options/Graphics/DisplaySettings.xml`
+
+Change the value of the 'FullScreen' setting to '1'
+
+## Can't launch some other games
+Replace the `proton` file in the root of your custom install with this version:
+https://raw.githubusercontent.com/redmcg/Proton/proton_3.16/proton
