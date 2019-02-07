@@ -54,6 +54,19 @@ then this is likely caused by a missing hostname entry in your `/etc/hosts` file
 
 ```127.0.1.1   mydesktop```
 
+## Internal error creating window ##
+A window pops up saying "Internal error creating window: Add value to collection of type 'System.Windows.Controls.UIElementCollection' threw an exception."
+
+You need to set your Wine prefix to use Windows 7. You can do this via:
+
+`winetricks win7`
+
+or
+
+`winecfg` and then change it in the 'Windows Version' drop down.
+
+In both cases you will need to set the `WINEPREFIX` environment variable first (via an `export` for example). The value of `WINEPREFIX` will be `<steam_install_loc>/steamapps/compatdata/359320/pfx` where the `steam_install_loc` is the location you installed Elite Dangerous (as listed under Steam -> Settings -> Downloads -> STEAM LIBRARY FOLDERS).
+
 ## Can't launch some other games
 Replace the `proton` file in the root of your custom install with this version:
 https://raw.githubusercontent.com/redmcg/Proton/proton_3.16/proton
