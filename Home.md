@@ -2,7 +2,7 @@
 **Warning**: If updating from a previous custom version of Proton for Elite Dangerous - please ensure you have completed the install before deleting the old custom version. Deleting a Proton version that is still configured for use by Steam causes all Proton games to be deleted.
 
 - create a 'compatibilitytools.d' directory under your 'steam' dir. On Ubuntu this is usually under `~/.steam` (e.g: `mkdir ~/.steam/compatibilitytools.d`) but it appears to be under `~/.local/share/Steam/compatibilitytools.d` on some other distros and installs.
-- copy [Proton_3.16-6_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-5_Beta/Proton_3.16-6_Beta_ED.tar.gz) to this directory
+- copy [Proton_3.16-6_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-6_Beta/Proton_3.16-6_Beta_ED.tar.gz) to this directory
 - extract the contents (e.g: `tar xf Proton_3.16-6_Beta_ED.tar.gz`)
 - run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 and vcrun2015 installed in the ED prefix)
 - restart Steam
