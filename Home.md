@@ -7,7 +7,7 @@
 - run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 and vcrun2015 installed in the ED prefix)
 - restart Steam
 - select this release from your Steam Play settings:
-![steamplay](https://user-images.githubusercontent.com/8346438/50379437-d8e48d80-069d-11e9-9aa6-b36a0f8e0118.png)
+![steamplay](https://user-images.githubusercontent.com/8346438/52897992-d9784b00-322c-11e9-94bb-4382366e32eb.png)
 
 Please note that you use this release at your own risk with no guarantees. Please see the LICENSE for full terms and conditions.
 
