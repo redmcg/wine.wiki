@@ -45,6 +45,8 @@ For example:
 
 `WINEPREFIX=~/.steam/steam/steamapps/compatdata/359320/pfx winetricks vcrun2015 win7`
 
+If the install of vcrun fails with an error like "Another version is installed", then it may be best to start clean and try again (by deleting your prefix).
+
 ## Can't change display settings to Fullscreen
 You can manually change your configuration by editing the file located at:
 `<steam_home>/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Local Settings/Application Data/Frontier Developments/Elite Dangerous/Options/Graphics/DisplaySettings.xml`
