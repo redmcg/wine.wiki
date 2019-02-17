@@ -39,6 +39,12 @@ Also note that nvidia-driver-410 and xorg-x11-server 1.19 combinations have a [c
 ## Game launches but I get an error "Make sure you start the game from the launcher so that you are up to date"
 This error occurs when vcrun2015 is not installed. If you have ran `./fixED.sh` then you may have to install it manually.
 
+If using winetricks; make sure you set the `WINEPREFIX` environment variable as described [here](https://github.com/redmcg/wine/wiki#internal-error-creating-window).
+
+For example:
+
+`WINEPREFIX=~/.steam/steam/steamapps/compatdata/359320/pfx winetricks vcrun2015 win7`
+
 ## Can't change display settings to Fullscreen
 You can manually change your configuration by editing the file located at:
 `<steam_home>/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Local Settings/Application Data/Frontier Developments/Elite Dangerous/Options/Graphics/DisplaySettings.xml`
