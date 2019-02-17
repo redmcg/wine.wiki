@@ -26,7 +26,6 @@ Then vulkan is not working correctly. If you are using Radeon on Ubuntu, please 
 
 ## When trying to login it says there was no or empty response
 Check your internet connection. If you are using IPv6, check that it is working correctly.
-This can also occur when there is a run-time library mismatch. Please ensure you are not running the Steam Beta client.
 
 I have also ran in to this issue when one of the addresses being returned by a DNS lookup was not reachable. A workaround was to add my own DNS entry to `/etc/hosts`.
 
