@@ -73,3 +73,7 @@ or
 `winecfg` and then change it in the 'Windows Version' drop down.
 
 In both cases you will need to set the `WINEPREFIX` environment variable first (via an `export` for example). The value of `WINEPREFIX` will be `<steam_install_loc>/steamapps/compatdata/359320/pfx` where the `steam_install_loc` is the location you installed Elite Dangerous (as listed under Steam -> Settings -> Downloads -> STEAM LIBRARY FOLDERS).
+
+# Alternatives
+- [Wine](https://github.com/redmcg/wine/wiki/Wine)
+- [Lutris](https://github.com/redmcg/wine/wiki/Lutris)
