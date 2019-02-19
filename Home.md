@@ -4,7 +4,7 @@
 - create a 'compatibilitytools.d' directory under your steam 'root' dir. This is usually under `~/.steam/root` (e.g: `mkdir ~/.steam/root/compatibilitytools.d`) but it appears to be under `~/.local/share/Steam/compatibilitytools.d` on some other distros and installs.
 - copy [Proton_3.16-7_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-7_Beta/Proton_3.16-7_Beta_ED.tar.gz) to this directory
 - extract the contents (e.g: `tar xf Proton_3.16-7_Beta_ED.tar.gz`)
-- run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 installed in the ED prefix. vcrun2015 is now in the [ED steam depot](https://steamdb.info/app/359320/))
+- run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 installed in the ED prefix. vcrun2015 is now in the [ED steam depot](https://steamdb.info/app/359320/depots/?branch=public))
 - restart Steam
 - select this release from your Steam Play settings:
 ![steamplay](https://user-images.githubusercontent.com/8346438/52897992-d9784b00-322c-11e9-94bb-4382366e32eb.png)
