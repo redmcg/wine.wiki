@@ -8,9 +8,9 @@ Note that wine 4.1 introduced a regression and should be avoided.
 How to obtain Wine will depend on your distro. For example, Ubuntu can use the apt repositories provided by winehq as described [here](https://wiki.winehq.org/Ubuntu).
 
 Up to date graphics drivers are also required. Please see the corresponding page for instructions for you card:
-- NVidia
-- AMD
-- Intel
+- [NVidia](https://github.com/redmcg/wine/wiki/NVidia)
+- [AMD](https://github.com/redmcg/wine/wiki/AMD)
+- [Intel](https://github.com/redmcg/wine/wiki/Intel)
 
 # Install
 ## Via Steam
