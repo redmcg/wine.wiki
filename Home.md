@@ -74,6 +74,13 @@ or
 
 In both cases you will need to set the `WINEPREFIX` environment variable first (via an `export` for example). The value of `WINEPREFIX` will be `<steam_install_loc>/steamapps/compatdata/359320/pfx` where the `steam_install_loc` is the location you installed Elite Dangerous (as listed under Steam -> Settings -> Downloads -> STEAM LIBRARY FOLDERS).
 
+## Keyboard does not work at all ##
+Sometimes, after the game is loaded and the main menu is shown, the mouse will work properly but no keystroke will be recognized. Ctrl+Alt+F might enable showing the framerate. Trying to enter Options -> Controls with mouse will not work.
+
+This kind of input failure is usually worked around by simply re-launching the game. Usually 2-3 attempts are enough.
+
+Note that if your keyboard works for navigation (WS keys) in the menu but you have other problems with bindings, this is not the same issue and will likely not be solved by mere reloading.
+
 # Alternatives
 - [Wine](https://github.com/redmcg/wine/wiki/Wine)
 - [Lutris](https://github.com/redmcg/wine/wiki/Lutris)
