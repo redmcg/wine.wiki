@@ -7,7 +7,7 @@ Note that wine 4.1 introduced a regression and should be avoided.
 
 How to obtain Wine will depend on your distro. For example, Ubuntu can use the apt repositories provided by winehq as described [here](https://wiki.winehq.org/Ubuntu). For Fedora, just install or update your wine packages (dnf install wine) - Fedora 27, 28 and 29 use newest wine staging packages.
 
-Up to date graphics drivers are also required. Please see the corresponding page for instructions for you card:
+Up to date graphics drivers are also required. Please see the corresponding page for instructions for your card:
 - [NVidia](https://github.com/redmcg/wine/wiki/NVidia)
 - [AMD](https://github.com/redmcg/wine/wiki/AMD)
 - [Intel](https://github.com/redmcg/wine/wiki/Intel)
@@ -31,11 +31,11 @@ Note that corefonts is not required for wine-staging. So the command would be, f
 
 The `WINEPREFIX` portion sets the respective environment value, which is used by wine to know where the WINEPREFIX is.
 
-`dotnet40` is DotNet version 4.0. This required for the launcher, which uses WPF (a part of the .NET framework).
+`dotnet40` is DotNet version 4.0. This is required for the launcher, which uses WPF (a part of the .NET framework).
 
 `vcrun2015` is Visual Studio 2015 Runtime. Without this, ED will launch, but you will get an error message: "Make sure you start the game from the launcher so that you are up to date" in place of the main menu.
 
-`dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to it's own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
+`dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to its own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
 `win7` configures the prefix to act as though it were Windows 7. This is required for the ED Launcher. Without this, you will get an error saying "internal error creating window" when the Launcher loads. Note that this also needs to be at the end of the command, as both `dotnet40` and `vcrun2015` result in the prefix being configured for XP (and the commands are executed in the order presented).
 
