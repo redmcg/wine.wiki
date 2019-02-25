@@ -29,7 +29,15 @@ The command to setup your wine prefix is:
 Note that corefonts is not required for wine-staging. So the command would be, for example:
 `WINEPREFIX=~/ED_pfx winetricks dotnet40 vcrun2015 dxvk win7`
 
-TODO - explain each item and why it's needed
+The `WINEPREFIX` portion sets the respective environment value, which is used by wine to know where the WINEPREFIX is.
+
+`dotnet40` is DotNet version 4.0. This required for the launcher, which uses WPF (a part of the .NET framework).
+
+`vcrun2015` is Visual Studio 2015 Runtime. Without this, ED will launch, but you will get an error message: "Make sure you start the game from the launcher so that you are up to date" in place of the main menu.
+
+`dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to it's own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
+
+`win7` configures the prefix to act as though it were Windows 7. This is required for the ED Launcher. Without this, you will get an error saying "internal error creating window" when the Launcher loads. Note that this also needs to be at the end of the command, as both `dotnet40` and `vcrun2015` result in the prefix being configured for XP (and the commands are executed in the order presented).
 
 # Run
 To run ED, change to the directory where EDLaunch.exe is location and run:
