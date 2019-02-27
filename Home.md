@@ -6,7 +6,8 @@
 - extract the contents (e.g: `tar xf Proton_3.16-7_Beta_ED.tar.gz`)
 - run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 installed in the ED prefix. vcrun2015 is now in the [ED steam depot](https://steamdb.info/app/359320/depots/?branch=public))
 - restart Steam
-- select this release from your Steam Play settings:
+- select this release from your Steam Play settings (as shown below)
+- if this is the first time running the game with a ED custom build, delete your existing prefix (example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`)
 ![steamplay](https://user-images.githubusercontent.com/8346438/52897992-d9784b00-322c-11e9-94bb-4382366e32eb.png)
 
 Please note that you use this release at your own risk with no guarantees. Please see the LICENSE for full terms and conditions.
@@ -44,7 +45,7 @@ For example:
 
 `WINEPREFIX=~/.steam/steam/steamapps/compatdata/359320/pfx winetricks vcrun2015 win7`
 
-If the install of vcrun fails with an error like "Another version is installed", then it may be best to start clean and try again (by deleting your prefix).
+If the install of vcrun fails with an error like "Another version is installed", then it may be best to start clean and try again (by deleting your prefix, example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`).
 
 ## Can't change display settings to Fullscreen
 You can manually change your configuration by editing the file located at:
