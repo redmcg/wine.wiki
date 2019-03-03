@@ -37,6 +37,8 @@ https://github.com/ValveSoftware/Proton/wiki/Requirements#graphics-drivers-requi
 Also note that nvidia-driver-410 and xorg-x11-server 1.19 combinations have a [compatibility issue](https://devtalk.nvidia.com/default/topic/1044851/linux/fyi-nvidia-410-78-driver-fails-with-segmentation-fault-on-fedora-fc29-workstation-with-nvs-510-card/post/5301522/#5301522).
 
 ## Game launches but I get an error "Make sure you start the game from the launcher so that you are up to date"
+**Note**: vcrun2015 was recently added to the ED Steam Depot and so it is now recommended to delete your existing prefix (example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`) if this is the first time running the game with a ED custom build
+
 This error occurs when vcrun2015 is not installed. If you have ran `./fixED.sh` then you may have to install it manually.
 
 If using winetricks; make sure you set the `WINEPREFIX` environment variable as described [here](https://github.com/redmcg/wine/wiki#internal-error-creating-window).
