@@ -6,9 +6,16 @@
 - extract the contents (e.g: `tar xf Proton_3.16-7_Beta_ED.tar.gz`)
 - run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 installed in the ED prefix. vcrun2015 is now in the [ED steam depot](https://steamdb.info/app/359320/depots/?branch=public))
 - restart Steam
-- select this release from your Steam Play settings (as shown below)
+- select this release from your Steam Play settings (as shown below) or force it just for Elite Dangerous (also shown below)
 - if this is the first time running the game with a ED custom build, delete your existing prefix (example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`)
+
+Select this option to use the custom build for all games:
+
 ![steamplay](https://user-images.githubusercontent.com/8346438/52897992-d9784b00-322c-11e9-94bb-4382366e32eb.png)
+
+Or select this option to use the custom build only for Elite Dangerous:
+
+![forceED](https://user-images.githubusercontent.com/8346438/53767995-a4a60c80-3f2b-11e9-86ea-53335b86f55d.png)
 
 Please note that you use this release at your own risk with no guarantees. Please see the LICENSE for full terms and conditions.
 
