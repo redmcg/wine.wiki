@@ -33,7 +33,7 @@ The `WINEPREFIX` portion sets the respective environment value, which is used by
 
 `dotnet40` is DotNet version 4.0. This is required for the launcher, which uses WPF (a part of the .NET framework).
 
-`vcrun2015` is Visual Studio 2015 Runtime. Without this, ED will launch, but you will get an error message: "Make sure you start the game from the launcher so that you are up to date" in place of the main menu.
+`vcrun2015` is Visual Studio 2015 Runtime. Without this, ED will launch, but you will get an error message: "Make sure you start the game from the launcher so that you are up to date" in place of the main menu. **Note**: A fix has been made and vcrun2015 should not longer be required from Wine v4.4.
 
 `dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to its own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
