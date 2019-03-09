@@ -2,14 +2,13 @@
 **Warning**: If updating from a previous custom version of Proton for Elite Dangerous - please ensure you have completed the install before deleting the old custom version. Deleting a Proton version that is still configured for use by Steam causes all Proton games to be deleted.
 
 - create a 'compatibilitytools.d' directory under your steam 'root' dir. This is usually under `~/.steam/root` (e.g: `mkdir ~/.steam/root/compatibilitytools.d`) but it appears to be under `~/.local/share/Steam/compatibilitytools.d` on some other distros and installs.
-- copy [Proton_3.16-7_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-7_Beta/Proton_3.16-7_Beta_ED.tar.gz) to this directory
-- extract the contents (e.g: `tar xf Proton_3.16-7_Beta_ED.tar.gz`)
-- run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 installed in the ED prefix. vcrun2015 is now in the [ED steam depot](https://steamdb.info/app/359320/depots/?branch=public))
+- copy [Proton_3.16-8_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-8_Beta/Proton_3.16-8_Beta_ED.tar.gz) to this directory
+- extract the contents (e.g: `tar xf Proton_3.16-8_Beta_ED.tar.gz`)
+- run `./fixED.sh` - which can be found in the root of the extracted directory (optional if you have dotnet40 installed in the ED prefix. As of Proton 3.16-8 Beta ED, vcrun2015 is no longer needed)
 - restart Steam
 - select this release from your Steam Play settings (as shown below) or force it just for Elite Dangerous (also shown below)
-- if this is the first time running the game with a ED custom build, delete your existing prefix (example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`)
 
-Select this option to use the custom build for all games:
+Select this option to use the custom build for all games (images are for older release - but process is the same):
 
 ![steamplay](https://user-images.githubusercontent.com/8346438/52897992-d9784b00-322c-11e9-94bb-4382366e32eb.png)
 
@@ -44,7 +43,7 @@ https://github.com/ValveSoftware/Proton/wiki/Requirements#graphics-drivers-requi
 Also note that nvidia-driver-410 and xorg-x11-server 1.19 combinations have a [compatibility issue](https://devtalk.nvidia.com/default/topic/1044851/linux/fyi-nvidia-410-78-driver-fails-with-segmentation-fault-on-fedora-fc29-workstation-with-nvs-510-card/post/5301522/#5301522).
 
 ## Game launches but I get an error "Make sure you start the game from the launcher so that you are up to date"
-**Note**: vcrun2015 was recently added to the ED Steam Depot and so it is now recommended to delete your existing prefix (example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`) if this is the first time running the game with a ED custom build
+**Note**: As of Proton 3.16-8 Beta ED, vcrun2015 is no longer required; therefore this error should no longer occur. If you are running an older version, then it should be noted vcrun2015 was recently added to the ED Steam Depot and so it is now recommended to delete your existing prefix (example: `rm -rf ~/.steam/steam/steamapps/compatdata/359320`) if this is the first time running the game with a ED custom build
 
 This error occurs when vcrun2015 is not installed. If you have ran `./fixED.sh` then you may have to install it manually.
 
