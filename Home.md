@@ -4,7 +4,7 @@
 - create a 'compatibilitytools.d' directory under your steam 'root' dir. This is usually under `~/.steam/root` (e.g: `mkdir ~/.steam/root/compatibilitytools.d`) but it appears to be under `~/.local/share/Steam/compatibilitytools.d` on some other distros and installs.
 - copy [Proton_3.16-8_Beta_ED.tar.gz](https://github.com/redmcg/wine/releases/download/ED_Proton_3.16-8_Beta/Proton_3.16-8_Beta_ED.tar.gz) to this directory
 - extract the contents (e.g: `tar xf Proton_3.16-8_Beta_ED.tar.gz`)
-- run `./fixED.sh` - which can be found in the root of the extracted directory (if you have dotnet40 installed in the ED prefix, then this step is optional. As of Proton 3.16-8 Beta ED, vcrun2015 is no longer needed)
+- run `./fixED.sh` - which can be found in the root of the extracted directory (this step is optional if you have dotnet40 installed in the ED prefix. As of Proton 3.16-8 Beta ED, vcrun2015 is no longer needed)
 - restart Steam
 - select this release from your Steam Play settings (as shown below) or force it just for Elite Dangerous (also shown below)
 
