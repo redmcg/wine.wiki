@@ -27,6 +27,7 @@ The command to setup your wine prefix is:
 `WINEPREFIX=<prefix_loc> winetricks dotnet40 vcrun2015 corefonts dxvk win7`
 
 Note that corefonts is not required for wine-staging and vcrun2015 is no longer required for wine version 4.4 and above. So the command (for wine-staging v4.4) would be, for example:
+
 `WINEPREFIX=~/ED_pfx winetricks dotnet40 dxvk win7`
 
 The `WINEPREFIX` portion sets the respective environment value, which is used by wine to know where the WINEPREFIX is.
