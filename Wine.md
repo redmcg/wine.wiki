@@ -36,6 +36,8 @@ The `WINEPREFIX` portion sets the respective environment value, which is used by
 
 `vcrun2015` is Visual Studio 2015 Runtime. Without this, ED will launch, but you will get an error message: "Make sure you start the game from the launcher so that you are up to date" in place of the main menu. **Note**: A fix has been made and vcrun2015 should no longer be required from Wine v4.4.
 
+`corefonts` is a number of Microsoft licensed fonts. Only required if you're using wine-devel (wine-staging substitutes these with open source alternatives). Without this, the launcher will crash when you click in the 'Password' text box when logging in at the launcher.
+
 `dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to its own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
 `win7` configures the prefix to act as though it were Windows 7. This is required for the ED Launcher. Without this, you will get an error saying "internal error creating window" when the Launcher loads. Note that this also needs to be at the end of the command, as both `dotnet40` and `vcrun2015` result in the prefix being configured for XP (and the commands are executed in the order presented).
