@@ -1,5 +1,5 @@
 # The official build of Proton 4.2 runs ED
-The custom build is no longer required.
+A custom build is no longer required.
 
 The ED prefix, however, still requires dotnet40 and vcrun2015 installed. If you've already been running ED, then these may already be installed (and 4.2 will work out of the box).
 
