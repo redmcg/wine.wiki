@@ -1,4 +1,27 @@
-# To install:
+# The official build of 4.2 Proton runs ED
+The custom build is no longer required.
+
+The ED prefix, however, still requires dotnet40 and vcrun2015 installed. If you've already been running ED, then these may already be installed (and 4.2 will work out of the box).
+
+If not, to install dotnet40 and vcrun2015, you will need:
+- wine (4.0 stable is recommended, but anything higher should also work); and
+- winetricks (20181203-next or higher).
+
+How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
+
+With these installed, run the following:
+```
+STEAMAPPS=~/.steam/steam/steamapps # see comment below about this value
+export WINEPREFIX=$STEAMAPPS/compatdata/359320/pfx
+rm -rf $WINEPREFIX
+winetricks -q dotnet40 vcrun2015 win7
+```
+
+The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of STEAMAPPS should be this path up until (and including) the `steamapps` directory.
+
+Note that the errors that pop-up when you first launch ED can be safely ignored.
+
+# To install the legacy custom build:
 **Warning**: If updating from a previous custom version of Proton for Elite Dangerous - please ensure you have completed the install before deleting the old custom version. Deleting a Proton version that is still configured for use by Steam causes all Proton games to be deleted.
 
 - create a 'compatibilitytools.d' directory under your steam 'root' dir. This is usually under `~/.steam/root` (e.g: `mkdir ~/.steam/root/compatibilitytools.d`) but it appears to be under `~/.local/share/Steam/compatibilitytools.d` on some other distros and installs.
