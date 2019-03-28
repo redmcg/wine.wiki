@@ -17,7 +17,7 @@ rm -rf $WINEPREFIX
 winetricks -q dotnet40 vcrun2015 win7
 ```
 
-The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of STEAMAPPS should be this path up until (and including) the `steamapps` directory.
+The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
 
 Note that the errors that pop-up when you first launch ED can be safely ignored.
 
