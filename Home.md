@@ -23,7 +23,7 @@ You can now launch the game (click 'Play' from within the Steam client).
 
 Note that the errors that pop-up when you first launch ED can be safely ignored.
 
-Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki/Home/_edit#troubleshooting) section below still applies; although most issues are related to:
+Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki#troubleshooting) section below still applies; although most issues are related to:
 - incorrect wine or winetricks version (see above); or
 - incorrect graphics driver (see the [DXVK](https://github.com/doitsujin/dxvk/wiki/Driver-support) wiki for recommended versions)
 
