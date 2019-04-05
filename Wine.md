@@ -7,6 +7,13 @@ Note that wine 4.1 introduced a regression and should be avoided.
 
 How to obtain Wine will depend on your distro. For example, Ubuntu can use the apt repositories provided by winehq as described [here](https://wiki.winehq.org/Ubuntu). For Fedora, just install or update your wine packages (dnf install wine) - Fedora 27, 28 and 29 use newest wine staging packages.
 
+To verify your versions, run:
+
+```
+$ wine64 --version
+$ winetricks --version
+```
+
 Up to date graphics drivers are also required. Please see the corresponding page for instructions for your card:
 - [NVidia](https://github.com/redmcg/wine/wiki/NVidia)
 - [AMD](https://github.com/redmcg/wine/wiki/AMD)
