@@ -19,7 +19,13 @@ winetricks -q dotnet40 vcrun2015 win7
 
 The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
 
+You can now launch the game (click 'Play' from within the Steam client).
+
 Note that the errors that pop-up when you first launch ED can be safely ignored.
+
+Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki/Home/_edit#troubleshooting) section below still applies; although most issues are related to:
+- incorrect wine or winetricks version (see above); or
+- incorrect graphics driver (see the [DXVK](https://github.com/doitsujin/dxvk/wiki/Driver-support) wiki for recommended versions)
 
 # To install the legacy custom build:
 **Warning**: If updating from a previous custom version of Proton for Elite Dangerous - please ensure you have completed the install before deleting the old custom version. Deleting a Proton version that is still configured for use by Steam causes all Proton games to be deleted.
@@ -41,7 +47,7 @@ Or select this option to use the custom build only for Elite Dangerous:
 
 Please note that you use this release at your own risk with no guarantees. Please see the LICENSE for full terms and conditions.
 
-# Known issues + solutions:
+# Troubleshooting:
 ## Custom version not showing in Steam
 The `compatibilitytools.d` dir needs to be created under the root of your steam install. This can be found by running `ps ux | grep steam.sh` whilst steam is running. Further troubleshooting can be performed by referring to the `compat_log.txt` found under the `<steamroot>/steam/logs` dir.
 
