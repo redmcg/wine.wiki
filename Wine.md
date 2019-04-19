@@ -7,6 +7,8 @@ Note that wine 4.1 introduced a regression and should be avoided.
 
 How to obtain Wine will depend on your distro. For example, Ubuntu can use the apt repositories provided by winehq as described [here](https://wiki.winehq.org/Ubuntu). For Fedora, just install or update your wine packages (dnf install wine) - Fedora 27, 28 and 29 use newest wine staging packages.
 
+Instructions for obtaining winetricks can be found [here](https://github.com/Winetricks/winetricks#installing).
+
 To verify your versions, run:
 
 ```
