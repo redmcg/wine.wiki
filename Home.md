@@ -50,8 +50,16 @@ Or select this option to use the custom build only for Elite Dangerous:
 Please note that you use this release at your own risk with no guarantees. Please see the LICENSE for full terms and conditions.
 
 # Troubleshooting:
-## Custom version not showing in Steam
-The `compatibilitytools.d` dir needs to be created under the root of your steam install. This can be found by running `ps ux | grep steam.sh` whilst steam is running. Further troubleshooting can be performed by referring to the `compat_log.txt` found under the `<steamroot>/steam/logs` dir.
+## Launcher doesn't... launch
+If your logs show:
+```
+0009:err:module:fixup_imports_ilonly mscoree.dll not found, IL-only binary L"EDLaunch.exe" cannot be loaded 0009:err:module:LdrInitializeThunk Importing dlls for 
+```
+then `dotnet40` has not installed correctly. Check that `wine-mono` was successfully removed by running:
+
+`wine64 uninstaller`
+
+If it is listed, you can manually remove it and try to installing `dotnet40` again.
 
 ## After clicking Launch on the launcher, the game never starts
 Make sure the driver for your graphics card is installed correctly and can run Vulkan. You can check with `vulkaninfo` or `vulkan-cube`.
@@ -120,6 +128,9 @@ Sometimes, after the game is loaded and the main menu is shown, the mouse will w
 This kind of input failure is usually worked around by simply re-launching the game. Usually 2-3 attempts are enough.
 
 Note that if your keyboard works for navigation (WS keys) in the menu but you have other problems with bindings, this is not the same issue and will likely not be solved by mere reloading.
+
+## Custom version not showing in Steam
+The `compatibilitytools.d` dir needs to be created under the root of your steam install. This can be found by running `ps ux | grep steam.sh` whilst steam is running. Further troubleshooting can be performed by referring to the `compat_log.txt` found under the `<steamroot>/steam/logs` dir.
 
 # Alternatives
 - [Wine](https://github.com/redmcg/wine/wiki/Wine)
