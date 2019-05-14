@@ -9,7 +9,7 @@ If not, to install dotnet40 and vcrun2015, you will need:
 
 How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
 
-Instructions for obtaining winetricks can be found [here](https://github.com/Winetricks/winetricks#installing). Note that it is worth updating winetricks even if it reports version 20190310-next as wine-mono was introduced to Proton version 4.2-3. wine-mono needs to be uninstalled to install dotnet40, and only a more recent version of winetricks will do this correctly.
+Instructions for obtaining winetricks can be found [here](https://github.com/Winetricks/winetricks#installing). Note that it is worth updating winetricks (with `winetricks --self-update`) even if it reports version 20190310-next as wine-mono was introduced to Proton version 4.2-3. wine-mono needs to be uninstalled to install dotnet40, and only a more recent version of winetricks will do this correctly.
 
 With these installed, run the following:
 ```
