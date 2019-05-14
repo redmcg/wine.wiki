@@ -59,7 +59,7 @@ then `dotnet40` has not installed correctly. Check that `wine-mono` was successf
 
 `wine64 uninstaller`
 
-If it is listed, you can manually remove it and try to installing `dotnet40` again.
+If it is listed, you can manually remove it and try installing `dotnet40` again.
 
 ## After clicking Launch on the launcher, the game never starts
 Make sure the driver for your graphics card is installed correctly and can run Vulkan. You can check with `vulkaninfo` or `vulkan-cube`.
