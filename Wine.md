@@ -54,6 +54,4 @@ The `WINEPREFIX` portion sets the respective environment value, which is used by
 # Run
 To run ED, change to the directory where EDLaunch.exe is location and run:
 
-`WINEPREFIX=<prefix_loc> wine64 EDLaunch.exe /novr /steam`
-
-The '/steam' parameter is optional, but does fix some glitches that would otherwise take place on the launcher. Note that if you installed outside Steam and a client upgrade is pending, starting with /steam will prevent you to perform the upgrade (and launch the game).
+`WINEPREFIX=<prefix_loc> wine64 EDLaunch.exe /novr`
