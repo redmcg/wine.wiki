@@ -1,13 +1,13 @@
 # Pre-requisites
 You need:
  - wine-devel 4.2 (or wine-staging 3.21) or higher;
- - winetricks 20181203-next or higher
+ - winetricks 20190310-next or higher
 
 Note that wine 4.1 introduced a regression and should be avoided.
 
 How to obtain Wine will depend on your distro. For example, Ubuntu can use the apt repositories provided by winehq as described [here](https://wiki.winehq.org/Ubuntu). For Fedora, just install or update your wine packages (dnf install wine) - Fedora 27, 28 and 29 use newest wine staging packages.
 
-Instructions for obtaining winetricks can be found [here](https://github.com/Winetricks/winetricks#installing).
+Instructions for obtaining winetricks can be found [here](https://github.com/Winetricks/winetricks#installing). Note that it is worth updating winetricks even if it reports version 20190310-next as the way wine-mono is installed changed in version 4.6.
 
 To verify your versions, run:
 
