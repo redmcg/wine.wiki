@@ -28,6 +28,10 @@ In steam, enable Proton for all titles and download Elite Dangerous. The locatio
 ## Via Frontier Installer
 TODO
 
+For some users (perhaps non-steam linked accounts), The Frontier Installer is still apparently available from the Frontier Store under 'My Account' -> 'My Downloadable Products'.
+
+If you know the rest of the steps (or can correct/confirm any of the above), then please consider contributing to this Wiki and updating it. All you need is a GitHub account.
+
 # Set-up wine prefix
 A 'wine prefix' is like an instance of Windows. It consists of the DLLs and registry settings. It is a best practice to create a new 'wine prefix' per game (to avoid conflicts). So these instructions setup a separate 'wine prefix' for ED. Note that it is possible to setup multiple prefixes and use the one ED install location.
 
