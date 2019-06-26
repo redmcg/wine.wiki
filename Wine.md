@@ -56,6 +56,6 @@ The `WINEPREFIX` portion sets the respective environment value, which is used by
 `win7` configures the prefix to act as though it were Windows 7. This is required for the ED Launcher. Without this, you will get an error saying "internal error creating window" when the Launcher loads. Note that this also needs to be at the end of the command, as both `dotnet40` and `vcrun2015` result in the prefix being configured for XP (and the commands are executed in the order presented).
 
 # Run
-To run ED, change to the directory where EDLaunch.exe is location and run:
+To run ED, change to the directory where EDLaunch.exe is located and run:
 
 `WINEPREFIX=<prefix_loc> wine64 EDLaunch.exe /novr`
