@@ -5,11 +5,11 @@ The ED prefix, however, still requires dotnet40 and vcrun2015 installed. If you'
 
 If not, to install dotnet40 and vcrun2015, you will need:
 - wine (4.0 stable is recommended, but anything higher should also work); and
-- winetricks (20190310-next or higher).
+- winetricks (20190615-next or higher).
 
 How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
 
-Instructions for obtaining `winetricks` can be found [here](https://github.com/Winetricks/winetricks#installing). Note that it is worth updating `winetricks` (with `winetricks --self-update`) even if it reports version `20190310-next` as how `wine-mono` was installed changed with Wine version 4.6. `wine-mono` needs to be uninstalled to install `dotnet40`, and only a more recent version of `winetricks` will do this correctly.
+Instructions for obtaining `winetricks` can be found [here](https://github.com/Winetricks/winetricks#installing). Note that how `wine-mono` was installed changed with Wine version 4.6. `wine-mono` needs to be uninstalled to install `dotnet40`, and only a more recent version of `winetricks` will do this correctly.
 
 With these installed, run the following:
 ```
