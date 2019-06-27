@@ -1,9 +1,9 @@
 # The official build of Proton 4.2 runs ED
 A custom build is no longer required.
 
-The ED prefix, however, still requires dotnet40 and vcrun2015 installed. If you've already been running ED, then these may already be installed (and 4.2 will work out of the box).
+The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required). If you've already been running ED, then this will already be installed (and 4.2 should work out of the box).
 
-If not, to install dotnet40 and vcrun2015, you will need:
+If not, to install dotnet40, you will need:
 - wine (4.0 stable is recommended, but anything higher should also work); and
 - winetricks (20190615-next or higher).
 
