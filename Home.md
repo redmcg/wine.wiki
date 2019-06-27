@@ -16,7 +16,7 @@ With these installed, run the following:
 STEAMAPPS=~/.steam/steam/steamapps # see comment below about this value
 export WINEPREFIX=$STEAMAPPS/compatdata/359320/pfx
 rm -rf $WINEPREFIX
-winetricks -q dotnet40 vcrun2015 win7
+winetricks -q dotnet40 win7
 ```
 
 The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
