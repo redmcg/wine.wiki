@@ -29,6 +29,8 @@ Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki
 - incorrect wine or winetricks version (see above); or
 - incorrect graphics driver (see the [DXVK](https://github.com/doitsujin/dxvk/wiki/Driver-support) wiki for recommended versions)
 
+[ProtonDB](https://www.protondb.com/app/359320) is also a useful resource.
+
 # To install the legacy custom build:
 **Warning**: If updating from a previous custom version of Proton for Elite Dangerous - please ensure you have completed the install before deleting the old custom version. Deleting a Proton version that is still configured for use by Steam causes all Proton games to be deleted.
 
