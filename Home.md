@@ -1,25 +1,69 @@
-# The official build of Proton 4.2 runs ED
+# The official build of Proton 4.2 and later runs ED
 A custom build is no longer required.
 
-The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required). If you've already been running ED, then this will already be installed (and 4.2 should work out of the box).
+The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
 
-If not, to install dotnet40, you will need:
-- wine (4.0 stable is recommended, but anything higher should also work); and
+You can install dotnet40:
+- [manually](https://github.com/redmcg/wine/wiki/Home/_edit#manual-install); or
+- [using winetricks](https://github.com/redmcg/wine/wiki/Home/_edit#using-winetricks)
+
+The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki/Home/_edit#using-winetricks) method.
+
+Note that I personally experienced freezes (as the ED client launched) after upgrading to 4.11, but these appeared to be resolved by recreating the prefix and using the manual process. So I recommend recreating your prefix and using the [manual](https://github.com/redmcg/wine/wiki/Home/_edit#manual-install) process if upgrading to 4.11.
+
+Both install methods require the setting of the WINEPREFIX environment variable.
+
+The WINEPREFIX tells wine where to install software and apply configuration changes.
+
+To set the WINEPREFIX, run the following:
+```
+STEAMAPPS=~/.steam/steam/steamapps # see comment below about this value
+export WINEPREFIX=$STEAMAPPS/compatdata/359320/pfx
+```
+
+The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
+
+## Manual install
+Make sure your WINEPREFIX is set (as shown above) and update your PATH to include the Proton version of wine.
+
+For example:
+```
+PROTONSTEAMAPPS=~/.steam/steam/steamapps # see comment below about this value
+PATH="$PROTONSTEAMAPPS/common/Proton 4.11/dist/bin:$PATH"
+```
+
+The value of `PROTONSTEAMAPPS` may be different for your system. To confirm, right-click the Proton version you will use to run ED (for example 'Proton 4.11'). This is found in Steam under Library -> Tools. Go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `PROTONSTEAMAPPS` should be this path up until (and including) the `steamapps` directory.
+
+You will also want the dotnet40 installer. If you have used winetricks, this will most likely be located here:
+- ~/.cache/winetricks/dotnet40/dotNetFx40_Full_x86_x64.exe
+
+Otherwise you can download it with:
+- `wget https://download.microsoft.com/download/9/5/A/95A9616B-7A37-4AF6-BC36-D6EA96C8DAAE/dotNetFx40_Full_x86_x64.exe`
+
+Now:
+1. Start with a clean prefix by deleting the current (`rm -rf $WINEPREFIX`)
+2. Run ED from Steam once (this will create the prefix and install a number of components before exiting quietly)
+3. Run `wine64 uninstaller` and remove 'Wine Mono Windows Support'
+4. Run `wine64 winecfg` and set 'Windows Version' to 'Windows XP'
+5. Install dotnet40 by running `wine64 dotNetFx40_Full_x86_x64.exe` from the path where dotNetFx40_Full_x86_x64.exe was downloaded
+6. Run `wine64 winecfg` again and set 'Windows Version' back to 'Windows 7'
+
+You should now be able to launch and play ED from within Steam.
+
+## Using winetricks
+You will need:
+- wine (4.0 stable is recommended for Proton 4.2, but anything higher should also work. For Proton 4.11, try using wine 4.11); and
 - winetricks (20190615-next or higher).
 
 How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
 
 Instructions for obtaining `winetricks` can be found [here](https://github.com/Winetricks/winetricks#installing). Note that how `wine-mono` was installed changed with Wine version 4.6. `wine-mono` needs to be uninstalled to install `dotnet40`, and only a more recent version of `winetricks` will do this correctly.
 
-With these installed, run the following:
+With these installed, make sure your WINEPREFIX is set (as shown above) and run the following:
 ```
-STEAMAPPS=~/.steam/steam/steamapps # see comment below about this value
-export WINEPREFIX=$STEAMAPPS/compatdata/359320/pfx
 rm -rf $WINEPREFIX
 winetricks -q dotnet40 win7
 ```
-
-The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
 
 You can now launch the game (click 'Play' from within the Steam client).
 
