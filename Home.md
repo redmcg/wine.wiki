@@ -4,12 +4,12 @@ A custom build is no longer required.
 The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
 
 You can install dotnet40:
-- [manually](https://github.com/redmcg/wine/wiki/Home/_edit#manual-install); or
-- [using winetricks](https://github.com/redmcg/wine/wiki/Home/_edit#using-winetricks)
+- [manually](https://github.com/redmcg/wine/wiki#manual-install); or
+- [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks)
 
-The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki/Home/_edit#using-winetricks) method.
+The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method.
 
-Note that I personally experienced freezes (as the ED client launched) after upgrading to 4.11, but these appeared to be resolved by recreating the prefix and using the manual process. So I recommend recreating your prefix and using the [manual](https://github.com/redmcg/wine/wiki/Home/_edit#manual-install) process if upgrading to 4.11.
+Note that I personally experienced freezes (as the ED client launched) after upgrading to 4.11, but these appeared to be resolved by recreating the prefix and using the manual process. So I recommend recreating your prefix and using the [manual](https://github.com/redmcg/wine/wiki#manual-install) process if upgrading to 4.11.
 
 Both install methods require the setting of the WINEPREFIX environment variable.
 
