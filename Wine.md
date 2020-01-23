@@ -39,7 +39,15 @@ The command to setup your wine prefix is:
 
 `WINEPREFIX=<prefix_loc> winetricks dotnet40 vcrun2015 corefonts dxvk win7`
 
-Note that corefonts is not required for wine-staging and vcrun2015 is no longer required for wine version 4.4 and above. So the command (for wine-staging v4.4) would be, for example:
+Note that version 1.5 and later of dxvk include d3d9, which causes issues with the Launcher. To disable this, run:
+
+```
+wine64 reg query 'HKCU\Software\Wine\DllOverrides' |
+  awk ' /d3d[x9]/ { print $1 } ' |
+  xargs -I {} wine64 reg delete 'HKCU\Software\Wine\DllOverrides' /v {} /f
+```
+
+Also note that corefonts is not required for wine-staging and vcrun2015 is no longer required for wine version 4.4 and above. So the command (for wine-staging v4.4) would be, for example:
 
 `WINEPREFIX=~/ED_pfx winetricks dotnet40 dxvk win7`
 
