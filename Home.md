@@ -97,6 +97,9 @@ Or select this option to use the custom build only for Elite Dangerous:
 Please note that you use this release at your own risk with no guarantees. Please see the LICENSE for full terms and conditions.
 
 # Troubleshooting:
+## Launcher doesn't show the 'Play' button
+This is a known issue with Proton 5.0. It is a result of d3d9 being rendered via Vulkan. A solution to this is still being investigated. The recommendation at the moment is to use Proton 4.11.
+
 ## Launcher doesn't... launch
 If your logs show:
 ```
