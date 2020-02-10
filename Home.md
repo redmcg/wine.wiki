@@ -6,8 +6,8 @@ The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun201
 Note that Proton 5.0-1 uses DXVK for d3d9. This can cause issues when rendering the launcher. If the 'Play' button no longer appears when using Proton 5.0-1, then (until another solution is found) it is recommended to use 4.11 instead.
 
 You can install dotnet40:
-- [manually](https://github.com/redmcg/wine/wiki#manual-install); or
-- [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks)
+- [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
+- [manually](https://github.com/redmcg/wine/wiki#manual-install)
 
 The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2 or Proton 5.0; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method. Ensure you have at least version 20191224-next of winetricks and Wine version 5 for Proton 5.0.
 
@@ -24,6 +24,30 @@ export WINEPREFIX=$STEAMAPPS/compatdata/359320/pfx
 ```
 
 The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
+
+## Using winetricks
+You will need:
+- wine (4.0 stable is recommended for Proton 4.2, but anything higher should also work. For Proton 4.11, try using wine 4.11); and
+- winetricks (20190615-next or higher).
+
+How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
+
+Instructions for obtaining `winetricks` can be found [here](https://github.com/Winetricks/winetricks#installing). Note that how `wine-mono` was installed changed with Wine version 4.6. `wine-mono` needs to be uninstalled to install `dotnet40`, and only a more recent version of `winetricks` will do this correctly.
+
+With these installed, make sure your WINEPREFIX is set (as shown above) and run the following:
+```
+rm -rf $WINEPREFIX
+winetricks -q dotnet40 win7
+```
+You can now launch the game (click 'Play' from within the Steam client).
+
+Note that the errors that pop-up when you first launch ED can be safely ignored.
+
+Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki#troubleshooting) section below still applies; although most issues are related to:
+- incorrect wine or winetricks version (see above); or
+- incorrect graphics driver (see the [DXVK](https://github.com/doitsujin/dxvk/wiki/Driver-support) wiki for recommended versions)
+
+[ProtonDB](https://www.protondb.com/app/359320) is also a useful resource.
 
 ## Manual install
 Make sure your WINEPREFIX is set (as shown above) and update your PATH to include the Proton version of wine.
@@ -51,31 +75,6 @@ Now:
 6. Run `wine64 winecfg` again and set 'Windows Version' back to 'Windows 7'
 
 You should now be able to launch and play ED from within Steam.
-
-## Using winetricks
-You will need:
-- wine (4.0 stable is recommended for Proton 4.2, but anything higher should also work. For Proton 4.11, try using wine 4.11); and
-- winetricks (20190615-next or higher).
-
-How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
-
-Instructions for obtaining `winetricks` can be found [here](https://github.com/Winetricks/winetricks#installing). Note that how `wine-mono` was installed changed with Wine version 4.6. `wine-mono` needs to be uninstalled to install `dotnet40`, and only a more recent version of `winetricks` will do this correctly.
-
-With these installed, make sure your WINEPREFIX is set (as shown above) and run the following:
-```
-rm -rf $WINEPREFIX
-winetricks -q dotnet40 win7
-```
-
-You can now launch the game (click 'Play' from within the Steam client).
-
-Note that the errors that pop-up when you first launch ED can be safely ignored.
-
-Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki#troubleshooting) section below still applies; although most issues are related to:
-- incorrect wine or winetricks version (see above); or
-- incorrect graphics driver (see the [DXVK](https://github.com/doitsujin/dxvk/wiki/Driver-support) wiki for recommended versions)
-
-[ProtonDB](https://www.protondb.com/app/359320) is also a useful resource.
 
 # To install the legacy custom build:
 **Warning**: If updating from a previous custom version of Proton for Elite Dangerous - please ensure you have completed the install before deleting the old custom version. Deleting a Proton version that is still configured for use by Steam causes all Proton games to be deleted.
