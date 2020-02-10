@@ -9,7 +9,7 @@ You can install dotnet40:
 - [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
 - [manually](https://github.com/redmcg/wine/wiki#manual-install)
 
-The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2 or Proton 5.0; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method. Ensure you have at least version 20191224-next of winetricks and Wine version 5 for Proton 5.0.
+The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2 or Proton 5.0; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method.
 
 Note that I personally experienced freezes (as the ED client launched) after upgrading to 4.11, but these appeared to be resolved by recreating the prefix and using the manual process. So I recommend recreating your prefix and using the [manual](https://github.com/redmcg/wine/wiki#manual-install) process if upgrading to 4.11.
 
@@ -27,7 +27,7 @@ The value of `STEAMAPPS` may be different for your system. To confirm, right-cli
 
 ## Using winetricks
 You will need:
-- wine (4.0 stable is recommended for Proton 4.2, but anything higher should also work. For Proton 4.11, try using wine 4.11); and
+- wine (4.0 stable is recommended for Proton 4.2, but anything higher should also work. For Proton 4.11, try using wine 4.11. For Proton 5.0, use wine 5.0 stable); and
 - winetricks (20190615-next or higher).
 
 How to get these depends on your distro. Please see the [Wine](https://github.com/redmcg/wine/wiki/Wine) section of this wiki for more information.
