@@ -47,6 +47,8 @@ wine64 reg query 'HKCU\Software\Wine\DllOverrides' |
   xargs -I {} wine64 reg delete 'HKCU\Software\Wine\DllOverrides' /v {} /f
 ```
 
+An alternative is to run EDLaunch with the '/steam' option and to set DXVK_FILTER_DEVICE_NAME (as described [here](https://github.com/doitsujin/dxvk/issues/1408#issuecomment-584934181)).
+
 Also note that corefonts is not required for wine-staging and vcrun2015 is no longer required for wine version 4.4 and above. So the command (for wine-staging v4.4) would be, for example:
 
 `WINEPREFIX=~/ED_pfx winetricks dotnet40 dxvk win7`
