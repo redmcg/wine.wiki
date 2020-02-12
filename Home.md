@@ -3,7 +3,11 @@ A custom build is no longer required.
 
 The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
 
-Note that Proton 5.0-1 uses DXVK for d3d9. This can cause issues when rendering the launcher. If the 'Play' button no longer appears when using Proton 5.0-1, then (until another solution is found) it is recommended to use 4.11 instead.
+Note that Proton 5.0-1 uses DXVK for d3d9. This can cause issues when rendering the launcher. If the 'Play' button no longer appears when using Proton 5.0-1, then there appears to be two options:
+1. If you have multiple GPUs, use the [DXVK_FILTER_DEVICE_NAME](https://github.com/doitsujin/dxvk#device-filter); or
+2. (until another solution is found) use 4.11 instead.
+
+See the [troubleshooting](https://github.com/redmcg/wine/wiki#launcher-doesnt-show-the-play-button) guide for additional details.
 
 You can install dotnet40:
 - [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
@@ -98,7 +102,13 @@ Please note that you use this release at your own risk with no guarantees. Pleas
 
 # Troubleshooting:
 ## Launcher doesn't show the 'Play' button
-This is a known issue with Proton 5.0. It is a result of d3d9 being rendered via Vulkan. A solution to this is still being investigated. The recommendation at the moment is to use Proton 4.11.
+This is a known issue with Proton 5.0. It is a result of d3d9 being rendered via Vulkan.
+
+If you have multiple GPUs, then one solution is to use the [DXVK_FILTER_DEVICE_NAME](https://github.com/doitsujin/dxvk#device-filter) environment variable to ensure the correct device is being used. For example:
+
+![](https://user-images.githubusercontent.com/8346438/74291217-3e0aaf00-4d88-11ea-8288-bed381fbc5db.png)
+
+If you don't have multiple GPUs (or this doesn't resolve the issue) the recommendation is to use Proton 4.11.
 
 ## Launcher doesn't... launch
 If your logs show:
