@@ -108,6 +108,10 @@ If you have multiple GPUs, then one solution is to use the [DXVK_FILTER_DEVICE_N
 
 ![](https://user-images.githubusercontent.com/8346438/74291217-3e0aaf00-4d88-11ea-8288-bed381fbc5db.png)
 
+Another option is to install dotnet48 (instead of dotnet40) and to run the following (with your WINEPREFIX set):
+
+`wine64 reg ADD 'HKLM\Software\Microsoft\Avalon.Graphics\MultiAdapterSupport' /v 'Z:\path\to\steamapps\common\Elite Dangerous\EDLaunch.exe' /t REG_DWORD /d 0 /f`
+
 If you don't have multiple GPUs (or this doesn't resolve the issue) the recommendation is to use Proton 4.11.
 
 ## Launcher doesn't... launch
