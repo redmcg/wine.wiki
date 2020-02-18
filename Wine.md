@@ -39,7 +39,7 @@ The command to setup your wine prefix is:
 
 `WINEPREFIX=<prefix_loc> winetricks dotnet40 vcrun2015 corefonts dxvk win7`
 
-Note that version 1.5 and later of dxvk include d3d9, which can causes issues with the Launcher (see https://github.com/doitsujin/dxvk/issues/1459 for additional details). If you wish to use Wine's version of d3d9 (which usually has no problem rendering the launcher), run:
+Note that version 1.5 and later of dxvk include d3d9, which can causes issues with the Launcher (see [here](https://github.com/doitsujin/dxvk/issues/1459) for additional details). If you wish to use Wine's version of d3d9 (which usually has no problem rendering the launcher), run:
 
 ```
 wine64 reg query 'HKCU\Software\Wine\DllOverrides' |
