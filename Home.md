@@ -3,7 +3,7 @@ A custom build is no longer required.
 
 The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
 
-Note that Proton 5.0-2 uses DXVK for d3d9. This can cause issues when rendering the launcher under certain configurations. See the [troubleshooting](https://github.com/redmcg/wine/wiki#launcher-doesnt-show-the-play-button) guide for additional details.
+Note that Proton 5.0-3 uses DXVK for d3d9. This can cause issues when rendering the launcher under certain configurations. See the [troubleshooting](https://github.com/redmcg/wine/wiki#launcher-doesnt-show-the-play-button) guide for additional details.
 
 You can install dotnet40:
 - [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
