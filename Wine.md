@@ -71,3 +71,7 @@ The `WINEPREFIX` portion sets the respective environment value, which is used by
 To run ED, change to the directory where EDLaunch.exe is located and run:
 
 `WINEPREFIX=<prefix_loc> wine64 EDLaunch.exe /novr`
+
+or with DXVK, it is recommended to include the '/steam' parameter:
+
+`WINEPREFIX=<prefix_loc> wine64 EDLaunch.exe /novr /steam`
