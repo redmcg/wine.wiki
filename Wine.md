@@ -39,15 +39,17 @@ The command to setup your wine prefix is:
 
 `WINEPREFIX=<prefix_loc> winetricks dotnet40 vcrun2015 corefonts dxvk win7`
 
-Note that version 1.5 and later of dxvk include d3d9, which can causes issues with the Launcher (see [here](https://github.com/doitsujin/dxvk/issues/1459) for additional details). If you wish to use Wine's version of d3d9 (which usually has no problem rendering the launcher), run:
+Note that version 1.5 and later of dxvk include d3d9. Version 1.5.4 and earlier, under some configurations, can causes issues rendering the Launcher (see [here](https://github.com/doitsujin/dxvk/issues/1459) for additional details).
+
+If you are using one of the affected versions, it is recommended that you upgrade. Note also that there is a separate rendering issue with dxvk and the launcher that can be resolved by passing the '/steam' parameter to the launcher.
+
+Alternatively you can use Wine's version of d3d9, run:
 
 ```
 wine64 reg query 'HKCU\Software\Wine\DllOverrides' |
   awk ' /d3d[x9]/ { print $1 } ' |
   xargs -I {} wine64 reg delete 'HKCU\Software\Wine\DllOverrides' /v {} /f
 ```
-
-An alternative is to run EDLaunch with the '/steam' option and to set DXVK_FILTER_DEVICE_NAME (as described [here](https://github.com/doitsujin/dxvk/issues/1408#issuecomment-584934181)).
 
 Also note that corefonts is not required for wine-staging and vcrun2015 is no longer required for wine version 4.4 and above. So the command (for wine-staging v4.4) would be, for example:
 
