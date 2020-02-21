@@ -55,7 +55,7 @@ Also note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki
 [ProtonDB](https://www.protondb.com/app/359320) is also a useful resource.
 
 ## Manual install
-Make sure your WINEPREFIX is set (as shown above) and update your PATH to include the Proton version of wine.
+**Make sure your WINEPREFIX is set** (as shown [above](https://github.com/redmcg/wine/wiki#setting-the-wine-prefix)) and update your PATH to include the Proton version of wine.
 
 For example:
 ```
