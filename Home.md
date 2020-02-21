@@ -17,6 +17,7 @@ The manual approach has more steps but does not require installation of any addi
 
 Note that I personally experienced freezes (as the ED client launched) after upgrading to 4.11, but these appeared to be resolved by recreating the prefix and using the manual process. So I recommend recreating your prefix and using the [manual](https://github.com/redmcg/wine/wiki#manual-install) process if upgrading to 4.11.
 
+## Setting the Wine prefix
 Both install methods require the setting of the WINEPREFIX environment variable.
 
 The WINEPREFIX tells wine where to install software and apply configuration changes.
@@ -38,7 +39,7 @@ How to get these depends on your distro. Please see the [Wine](https://github.co
 
 Instructions for obtaining `winetricks` can be found [here](https://github.com/Winetricks/winetricks#installing). Note that how `wine-mono` was installed changed with Wine version 4.6. `wine-mono` needs to be uninstalled to install `dotnet40`, and only a more recent version of `winetricks` will do this correctly.
 
-With these installed, make sure your WINEPREFIX is set (as shown above) and run the following:
+With these installed, **make sure your WINEPREFIX is set** (as shown [above](https://github.com/redmcg/wine/wiki#setting-the-wine-prefix)) and run the following:
 ```
 rm -rf $WINEPREFIX
 winetricks -q dotnet40 win7
