@@ -99,9 +99,11 @@ Please note that you use this release at your own risk with no guarantees. Pleas
 
 # Troubleshooting:
 ## Launcher doesn't show the 'Play' button
-This is a known issue with Proton 5.0. It is a result of d3d9 being rendered via Vulkan.
+This is a known issue under some configurations with Proton 5.0-1 and 5.0-2. From Proton 5-0, dxvk is used to implement d3d9 (d3d9 being used by WPF within DotNet). This issue has now been fixed (but not yet included in a new Proton build). See https://github.com/doitsujin/dxvk/issues/1459 for additional details.
 
-If you have multiple GPUs, then one solution is to use the [DXVK_FILTER_DEVICE_NAME](https://github.com/doitsujin/dxvk#device-filter) environment variable to ensure the correct device is being used. For example:
+So you can upgrade to the latest DXVK, or you can try the following work-arounds:
+
+If you have multiple GPUs, one solution is to use the [DXVK_FILTER_DEVICE_NAME](https://github.com/doitsujin/dxvk#device-filter) environment variable to ensure the correct device is being used. For example:
 
 ![](https://user-images.githubusercontent.com/8346438/74291217-3e0aaf00-4d88-11ea-8288-bed381fbc5db.png)
 
@@ -109,7 +111,7 @@ Another option is to install dotnet48 (instead of dotnet40) and to run the follo
 
 `wine64 reg ADD 'HKLM\Software\Microsoft\Avalon.Graphics\MultiAdapterSupport' /v 'Z:\path\to\steamapps\common\Elite Dangerous\EDLaunch.exe' /t REG_DWORD /d 0 /f`
 
-If you don't have multiple GPUs (or this doesn't resolve the issue) the recommendation is to use Proton 4.11.
+If you don't have multiple GPUs (or none of these options resolve the issue) the recommendation is to use Proton 4.11.
 
 ## Launcher doesn't... launch
 If your logs show:
