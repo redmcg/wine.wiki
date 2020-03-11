@@ -97,9 +97,9 @@ Please note that you use this release at your own risk with no guarantees. Pleas
 
 # Troubleshooting:
 ## Launcher doesn't show the 'Play' button
-This is a known issue under some configurations with Proton 5.0-1 thru 5.0-3. From Proton 5-0, dxvk is used to implement d3d9 (d3d9 being used by WPF within DotNet). This issue has now been fixed (but not yet included in a new Proton build). See https://github.com/doitsujin/dxvk/issues/1459 for additional details.
+This is a known issue under some configurations with Proton 5.0-1 thru 5.0-3. From Proton 5-0, dxvk is used to implement d3d9 (d3d9 being used by WPF within DotNet). This issue has been fixed in DXVK v1.5.5 which is included in Proton 5.0-4. See https://github.com/doitsujin/dxvk/issues/1459 for additional details.
 
-So you can upgrade to the latest DXVK, or you can try the following work-arounds:
+So you can upgrade to the latest Proton version, or you can try the following work-arounds:
 
 If you have multiple GPUs, one solution is to use the [DXVK_FILTER_DEVICE_NAME](https://github.com/doitsujin/dxvk#device-filter) environment variable to ensure the correct device is being used. For example:
 
