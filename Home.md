@@ -190,6 +190,12 @@ This kind of input failure is usually worked around by simply re-launching the g
 
 Note that if your keyboard works for navigation (WS keys) in the menu but you have other problems with bindings, this is not the same issue and will likely not be solved by mere reloading.
 
+## Game is crashing a lot, or getting stuck in black screen after launcher
+By default, Proton uses esync. esync with Elite Dangerous uses a lot of file descriptors, and running out of file descriptors can result in a game crash (as noted [here](https://github.com/redmcg/wine/issues/13)).
+
+See the esync readme for additional details (including how to increase your limit):<br/>
+https://github.com/zfigura/wine/blob/esync/README.esync
+
 ## Custom version not showing in Steam
 The `compatibilitytools.d` dir needs to be created under the root of your steam install. This can be found by running `ps ux | grep steam.sh` whilst steam is running. Further troubleshooting can be performed by referring to the `compat_log.txt` found under the `<steamroot>/steam/logs` dir.
 
