@@ -41,7 +41,7 @@ pipx upgrade protontricks
 
 In order for protontricks to work, the Wine prefix must already exist. To do this, simple run the game once (you may get an error or it will just silently exit).
 
-Once winetricks and protontricks are installed (and you've tried to run Elite Dangerous at least once), run:
+Once winetricks and protontricks are installed (and you've tried to run Elite Dangerous at least once), run:<br/>
 ```protontricks 359320 -q dotnet40```
 
 ## Using winetricks
