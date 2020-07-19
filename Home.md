@@ -4,15 +4,16 @@ A custom build is no longer required.
 The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
 
 You can install dotnet40:
+- [using protontricks](https://github.com/redmcg/wine/wiki#using-protontricks);
 - [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
 - [manually](https://github.com/redmcg/wine/wiki#manual-install)
 
-The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed, and are using Proton 4.2 or Proton 5.0; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method.
+Using protontricks is the easiest solution, but does require the installation of some python tools.
 
-Note that I personally experienced freezes (as the ED client launched) after upgrading to 4.11, but these appeared to be resolved by recreating the prefix and using the manual process. So I recommend recreating your prefix and using the [manual](https://github.com/redmcg/wine/wiki#manual-install) process if upgrading to 4.11.
+The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method over the manual install.
 
 ## Setting the Wine prefix
-Both install methods require the setting of the WINEPREFIX environment variable.
+This step is not required with protontricks (it will set the WINEPREFIX for you). But the other two install methods require the setting of the WINEPREFIX environment variable.
 
 The WINEPREFIX tells wine where to install software and apply configuration changes.
 
@@ -23,6 +24,25 @@ export WINEPREFIX=$STEAMAPPS/compatdata/359320/pfx
 ```
 
 The value of `STEAMAPPS` may be different for your system. To confirm, right-click ED (in your Steam library) and go to Properties -> Local Files (the tab) -> Browse Local Files. The value of `STEAMAPPS` should be this path up until (and including) the `steamapps` directory.
+
+## Using protontricks
+You will need:
+- protontricks
+- winetricks (20190615-next or higher).
+
+How to install these will depend on your distribution. But for Ubuntu 20.04, run the following commands (credit to Duke on ProtonDB):
+```
+sudo apt install python3-pip python3-setuptools python3-venv winetricks
+python3 -m pip install --user pipx
+~/.local/bin/pipx ensurepath
+pipx install protontricks
+pipx upgrade protontricks
+```
+
+In order for protontricks to work, the Wine prefix must already exist. To do this, simple run the game once (you may get an error or it will just silently exit).
+
+Once winetricks and protontricks are installed (and you've tried to run Elite Dangerous at least once), run:
+```protontricks 359320 -q dotnet40```
 
 ## Using winetricks
 You will need:
