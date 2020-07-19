@@ -10,7 +10,7 @@ You can install dotnet40:
 
 Using protontricks is the easiest solution, but does require the installation of some python tools.
 
-The manual approach has more steps but does not require installation of any additional software. If you already have `wine` and `winetricks` installed; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method over the manual install.
+The manual approach has more steps, but does not require installation of any additional software. If you already have `wine` and `winetricks` installed; then I recommend using the [winetricks](https://github.com/redmcg/wine/wiki#using-winetricks) method over the manual install.
 
 ## Setting the Wine prefix
 This step is not required with protontricks (it will set the WINEPREFIX for you). But the other two install methods require the setting of the WINEPREFIX environment variable.
