@@ -40,7 +40,7 @@ pipx install protontricks
 In order for protontricks to work, the Wine prefix must already exist. To do this, simply run the game once (you may get an error or it will just silently exit).
 
 Once winetricks and protontricks are installed (and you've tried to run Elite Dangerous at least once), run:<br/>
-```~/.local/bin/protontricks 359320 -q dotnet40```
+```protontricks 359320 -q dotnet40```
 
 You can now launch the game (click 'Play' from within the Steam client).
 
