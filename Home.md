@@ -32,15 +32,15 @@ You will need:
 
 How to install these will depend on your distribution. But for Ubuntu 20.04, run the following commands ([credit to Duke on ProtonDB](https://www.protondb.com/app/359320#uaZRrz4hzM)):
 ```
-sudo apt install python3-pip winetricks
+sudo apt install python3-pip python3-venv winetricks
 python3 -m pip install --user pipx
-pipx install protontricks
+~/.local/bin/pipx install protontricks # use upgrade instead of install if protontricks was already installed
 ```
 
 In order for protontricks to work, the Wine prefix must already exist. To do this, simply run the game once (you may get an error or it will just silently exit).
 
 Once winetricks and protontricks are installed (and you've tried to run Elite Dangerous at least once), run:<br/>
-```protontricks 359320 -q dotnet40```
+```protontricks 359320 -q dotnet40 # use full path if not on path. e.g. ~/.local/bin/protontricks```
 
 You can now launch the game (click 'Play' from within the Steam client).
 
