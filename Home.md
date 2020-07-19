@@ -36,7 +36,6 @@ sudo apt install python3-pip python3-setuptools python3-venv winetricks
 python3 -m pip install --user pipx
 ~/.local/bin/pipx ensurepath
 pipx install protontricks
-pipx upgrade protontricks
 ```
 
 In order for protontricks to work, the Wine prefix must already exist. To do this, simple run the game once (you may get an error or it will just silently exit).
