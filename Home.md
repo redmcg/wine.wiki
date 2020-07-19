@@ -43,6 +43,14 @@ In order for protontricks to work, the Wine prefix must already exist. To do thi
 Once winetricks and protontricks are installed (and you've tried to run Elite Dangerous at least once), run:<br/>
 ```protontricks 359320 -q dotnet40```
 
+You can now launch the game (click 'Play' from within the Steam client).
+
+Note that much of the [troubleshooting](https://github.com/redmcg/wine/wiki#troubleshooting) section below still applies; although most issues are related to:
+- incorrect wine or winetricks version (see above); or
+- incorrect graphics driver (see the [DXVK](https://github.com/doitsujin/dxvk/wiki/Driver-support) wiki for recommended versions)
+
+[ProtonDB](https://www.protondb.com/app/359320) is also a useful resource.
+
 ## Using winetricks
 You will need:
 - wine (4.0 stable is recommended for Proton 4.2, but anything higher should also work. For Proton 4.11, try using wine 4.11. For Proton 5.0, use wine 5.0 stable); and
