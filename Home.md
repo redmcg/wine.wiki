@@ -27,7 +27,7 @@ The value of `STEAMAPPS` may be different for your system. To confirm, right-cli
 
 ## Using protontricks
 You will need:
-- protontricks
+- protontricks; and
 - winetricks (20190615-next or higher).
 
 How to install these will depend on your distribution. But for Ubuntu 20.04, run the following commands (credit to Duke on ProtonDB):
