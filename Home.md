@@ -32,9 +32,8 @@ You will need:
 
 How to install these will depend on your distribution. But for Ubuntu 20.04, run the following commands ([credit to Duke on ProtonDB](https://www.protondb.com/app/359320#uaZRrz4hzM)):
 ```
-sudo apt install python3-pip python3-setuptools python3-venv winetricks
+sudo apt install python3-pip winetricks
 python3 -m pip install --user pipx
-~/.local/bin/pipx ensurepath
 pipx install protontricks
 ```
 
