@@ -34,7 +34,8 @@ How to install these will depend on your distribution. But for Ubuntu 20.04, run
 ```
 sudo apt install python3-pip python3-venv winetricks
 python3 -m pip install --user pipx
-~/.local/bin/pipx install protontricks # use 'upgrade' instead of 'install' if protontricks was already installed
+PATH=~/.local/bin:"$PATH" # note that .profile by default adds this path if it existed when you logged in
+pipx install protontricks # use 'upgrade' instead of 'install' if protontricks was already installed
 ```
 
 In order for protontricks to work, the Wine prefix must already exist. To do this, simply run the game once (you may get an error or it will just silently exit).
