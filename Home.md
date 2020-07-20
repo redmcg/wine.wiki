@@ -34,7 +34,7 @@ How to install these will depend on your distribution. But for Ubuntu 20.04, run
 ```
 sudo apt install python3-pip python3-venv winetricks
 python3 -m pip install --user pipx
-PATH=~/.local/bin:"$PATH" # note that .profile by default adds this path if it existed when you logged in
+PATH=~/.local/bin:"$PATH" # note that ~/.profile by default adds this path if it existed when you logged in
 pipx install protontricks # use 'upgrade' instead of 'install' if protontricks was already installed
 ```
 
