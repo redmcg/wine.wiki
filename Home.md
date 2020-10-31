@@ -3,6 +3,8 @@ A custom build is no longer required.
 
 The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
 
+There are reports that 5.13-1 has issues with installing dotnet40. An alternative is to install a custom build of [wine-mono](https://github.com/redmcg/wine-mono/wiki).
+
 You can install dotnet40:
 - [using protontricks](https://github.com/redmcg/wine/wiki#using-protontricks);
 - [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
