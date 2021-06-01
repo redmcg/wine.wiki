@@ -1,11 +1,11 @@
 # The official build of Proton 4.2 and later runs ED
 A custom build is no longer required.
 
-The ED prefix, however, still requires dotnet40 installed (as of 4.2-8, vcrun2015 is no longer required).
+The ED prefix, however, will require at least wine-mono version 6.2.0 installed.
 
-There are reports that 5.13-1 has issues with installing dotnet40. An alternative is to install a custom build of [wine-mono](https://github.com/redmcg/wine-mono/wiki).
+Proton 6.3-4 currently comes with wine-mono version 6.1.2, so you will need to install version 6.2.0 manually. Instructions on how to do so can be found [here](https://github.com/redmcg/wine-mono/wiki).
 
-You can install dotnet40:
+As an alternative to wine-mono, you can try to install dotnet40:
 - [using protontricks](https://github.com/redmcg/wine/wiki#using-protontricks);
 - [using winetricks](https://github.com/redmcg/wine/wiki#using-winetricks); or
 - [manually](https://github.com/redmcg/wine/wiki#manual-install)
