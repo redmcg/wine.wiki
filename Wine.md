@@ -35,15 +35,9 @@ A 'wine prefix' is like an instance of Windows. It consists of the DLLs and regi
 
 The command to setup your wine prefix is:
 
-`WINEPREFIX=<prefix_loc> winetricks corefonts dxvk`
-
-Also note that corefonts is not required for wine-staging. So the command (for wine-staging) would be, for example:
-
-`WINEPREFIX=~/ED_pfx winetricks dxvk`
+`WINEPREFIX=<prefix_loc> winetricks dxvk`
 
 The `WINEPREFIX` portion sets the respective environment value, which is used by wine to know where the WINEPREFIX is.
-
-`corefonts` is a number of Microsoft licensed fonts. Only required if you're using wine-devel (wine-staging substitutes these with open source alternatives). Without this, the launcher will crash when you click in the 'Password' text box when logging in at the launcher.
 
 `dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to its own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
