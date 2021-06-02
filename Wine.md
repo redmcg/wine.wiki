@@ -1,6 +1,6 @@
 # Pre-requisites
 You need:
- - wine-devel 6.9 or higher
+ - wine-devel 6.10 or higher
 
 How to obtain Wine will depend on your distro. For example, Ubuntu can use the apt repositories provided by winehq as described [here](https://wiki.winehq.org/Ubuntu). For Fedora, just install or update your wine packages (dnf install wine) - Fedora 27, 28 and 29 use newest wine staging packages.
 
