@@ -41,6 +41,12 @@ The `WINEPREFIX` portion sets the respective environment value, which is used by
 
 `dxvk` is a DirectX to Vulkan conversion layer. This is optional, but without it, Wine will default to its own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
+You will also need at least version 6.2.0 of wine-mono. You can download this [here](https://github.com/madewokherd/wine-mono/releases/download/wine-mono-6.2.0/wine-mono-6.2.0-x86.msi).
+
+And install by running:
+
+`WINEPREFIX=<prefix_loc> wine64 msiexec /i _<path_to_msi>_/wine-mono-6.2.0-x86.msi`
+
 # Run
 To run ED, change to the directory where EDLaunch.exe is located and run:
 
