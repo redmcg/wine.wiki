@@ -3,6 +3,9 @@ A custom build is no longer required. No modifications are required.
 
 The rest of this wiki is here for legacy reasons
 
+
+If you're new to Linux, the steps provided [here](https://www.addictivetips.com/ubuntu-linux-tips/elite-dangerous-linux/amp) (for installing Steam and Elite Dangerous) may prove useful.
+
 ## Legacy
 
 With older versions of Proton, the ED prefix required a manual updated to at least wine-mono version 6.2.0.
