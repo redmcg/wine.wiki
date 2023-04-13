@@ -1,4 +1,4 @@
-Note: These instructions were most recently tested against winehq-devel version 7.19 on Ubuntu 22.04 LTS.
+Note: These instructions were most recently tested against winehq-stable version 8.0 on Ubuntu 22.04 LTS.
 
 # Pre-requisites
 You need:
