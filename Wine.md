@@ -32,7 +32,7 @@ A 'wine prefix' is like an instance of Windows. It consists of the DLLs and regi
 
 You will need at least version 6.2.0 of wine-mono. As of wine version 6.10, wine-mono version 6.2.0 is installed by default, so you will be able to run ED without any modification to your prefix. However, it is still recommended that you install dxvk. (Update: wine-9.0-rc1 requires dxvk as Wine's D3D causes the ED client to crash)
 
-dxvk is a DirectX to Vulkan conversion layer. Without dxvk, Wine will default to its own DX11 implementation which uses OpenGL instead of Vulkan. But this currently has a number of rendering and performance issues, so dxvk is recommended.
+dxvk is a DirectX to Vulkan conversion layer. Without dxvk, Wine will default to its own DX11 implementation which uses OpenGL by default (although it can be configured to use Vulkan). But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
 To install dxvk, run:
 
