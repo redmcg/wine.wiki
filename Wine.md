@@ -30,7 +30,7 @@ If you know the rest of the steps (or can correct/confirm any of the above), the
 # Set-up wine prefix
 A 'wine prefix' is like an instance of Windows. It consists of the DLLs and registry settings. It is a best practice to create a new 'wine prefix' per game (to avoid conflicts). So these instructions setup a separate 'wine prefix' for ED. Note that it is possible to setup multiple prefixes and use the one ED install location.
 
-You will need at least version 6.2.0 of wine-mono. As of wine version 6.10, wine-mono version 6.2.0 is installed by default, so you will be able to run ED without any modification to your prefix. However, it is still recommended that you install dxvk. (Update: wine-9.0-rc1 requires dxvk as Wine's D3D causes the ED client to crash)
+You will need at least version 6.2.0 of wine-mono. As of wine version 6.10, wine-mono version 6.2.0 is installed by default, so you will be able to run ED without any modification to your prefix. However, it is still recommended that you install dxvk. (Update: wine-9.1 requires dxvk as Wine's D3D causes the ED client to crash during start-up. Although you can work around this using the vulkan renderer [environment variable: `WINE_D3D_CONFIG='renderer=vulkan'`])
 
 dxvk is a DirectX to Vulkan conversion layer. Without dxvk, Wine will default to its own DX11 implementation which uses OpenGL by default (although it can be configured to use Vulkan). But this currently has a number of rendering and performance issues, so dxvk is recommended.
 
